@@ -48,7 +48,9 @@ lib/records.js                  forms ⇄ records, postcode → area
 lib/oauth.js                    ATProto OAuth (PKCE, PAR, DPoP) with sign-up
 lib/area-picker.js, lib/map.js  the area combobox; the MapLibre map
 gazetteer/                      UK area gazetteer and its build script
-lexicons/                       copies of the CultureBlocs lexicons, for tests
+lexicons/                       the CultureBlocs lexicons, for tests: synced, never edit
+lexicons.lock                   which cultureblocs-string version lexicons/ is pinned to
+scripts/sync_lexicons.py        python scripts/sync_lexicons.py [--check]
 test/                           node --test suites; test/fixtures is invented data
 ```
 
