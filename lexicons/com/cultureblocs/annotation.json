@@ -69,6 +69,15 @@
               "ref": "com.cultureblocs.defs#imageRef"
             },
             "description": "Published images as imageRefs. Tier 0 records use `media` (local refs); the promoter uploads the bytes and maps alt + aspectRatio across at publish time."
+          },
+          "sources": {
+            "type": "array",
+            "maxLength": 20,
+            "items": {
+              "type": "ref",
+              "ref": "com.cultureblocs.defs#source"
+            },
+            "description": "Where this record's information came from, or via whom (com.cultureblocs.defs#source). Optional."
           }
         }
       }

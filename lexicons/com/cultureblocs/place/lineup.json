@@ -56,6 +56,15 @@
           "createdAt": {
             "type": "string",
             "format": "datetime"
+          },
+          "sources": {
+            "type": "array",
+            "maxLength": 20,
+            "items": {
+              "type": "ref",
+              "ref": "com.cultureblocs.defs#source"
+            },
+            "description": "Where this record's information came from, or via whom (com.cultureblocs.defs#source). Optional."
           }
         }
       }

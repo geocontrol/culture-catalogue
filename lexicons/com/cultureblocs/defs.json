@@ -420,6 +420,74 @@
           "maxGraphemes": 100
         }
       }
+    },
+    "source": {
+      "type": "object",
+      "description": "Where a record's information came from (role `source`), or who or what passed it on (role `via`). Give at least one of uri, record, did or name. Optional on every current record type as `sources`. A person is named only by DID: publishers drop a `person` source without one, and a bare name with no type, uri or record, because a bare name may be a private individual.",
+      "properties": {
+        "role": {
+          "type": "string",
+          "maxGraphemes": 32,
+          "knownValues": [
+            "source",
+            "via"
+          ],
+          "description": "source: where the information originated (a press release, the venue's own site, a catalogue). via: who or what passed it on (a mailing list, a friend's post, an aggregator). Readers treat any other value as source."
+        },
+        "type": {
+          "type": "string",
+          "maxGraphemes": 32,
+          "knownValues": [
+            "website",
+            "publication",
+            "pressRelease",
+            "mailingList",
+            "socialPost",
+            "broadcast",
+            "dataset",
+            "record",
+            "organisation",
+            "person",
+            "firsthand"
+          ],
+          "description": "What kind of source. firsthand: the author saw or heard it themselves. Advisory: new kinds need no schema change."
+        },
+        "name": {
+          "type": "string",
+          "maxGraphemes": 300,
+          "description": "Human-readable name or title: the publication, list, account or document."
+        },
+        "uri": {
+          "type": "string",
+          "format": "uri",
+          "description": "Where the source can be read."
+        },
+        "record": {
+          "type": "ref",
+          "ref": "#strongRef",
+          "description": "An ATProto record the information came from, e.g. another member's published bead or listing."
+        },
+        "did": {
+          "type": "string",
+          "format": "did",
+          "description": "The account it came from or via: a person, venue or organisation with an ATProto identity."
+        },
+        "license": {
+          "type": "string",
+          "maxGraphemes": 100,
+          "description": "Terms the source's information is under: an SPDX id (CC-BY-4.0, CC0-1.0, OGL-UK-3.0) or a URL to the terms."
+        },
+        "retrievedAt": {
+          "type": "string",
+          "format": "datetime",
+          "description": "When the author read or received it."
+        },
+        "note": {
+          "type": "string",
+          "maxGraphemes": 300,
+          "description": "Anything a reader needs to weigh the source, e.g. 'organiser's announcement; times may change'."
+        }
+      }
     }
   }
 }
