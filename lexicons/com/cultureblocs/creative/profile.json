@@ -76,6 +76,15 @@
             "type": "string",
             "format": "datetime",
             "description": "When this record was first stamped. The only immutable field: everything else may be revised by publishing a new commit."
+          },
+          "sources": {
+            "type": "array",
+            "maxLength": 20,
+            "items": {
+              "type": "ref",
+              "ref": "com.cultureblocs.defs#source"
+            },
+            "description": "Where this record's information came from, or via whom (com.cultureblocs.defs#source). Optional."
           }
         }
       }
