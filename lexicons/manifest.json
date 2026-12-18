@@ -1,6 +1,6 @@
 {
   "name": "com.cultureblocs lexicons",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "source": "geocontrol/cultureblocs-string",
   "hashAlgorithm": "sha256",
   "files": {
@@ -10,7 +10,7 @@
     "com/cultureblocs/creative/connection.json": "c1b2a2688d08e16d5ae511419e627c44d402c3b19d408ba20ab3c5b0ebb09888",
     "com/cultureblocs/creative/profile.json": "e94016951d3cec9ef59510d5dd0bd5574af57e9a9b4c7b87bfd7c91468bab0ac",
     "com/cultureblocs/creative/work.json": "9d5dc6f42e9892af1fc8247b05cff1ac9e34da5fa5f7309f5005e896f49fd735",
-    "com/cultureblocs/defs.json": "0b4184c34a5dce361748adcbd6ab7255c97c6c72b223d191d3e9076b3227a42e",
+    "com/cultureblocs/defs.json": "d49e54b550ecd2fe752a292e4cb1f027ac3290f5fd27a071d304829decc53891",
     "com/cultureblocs/offer.json": "75b5e6042af004cbd2d4096dfd9333aea69dd68c4d6edad35d16b1bdead4f055",
     "com/cultureblocs/place/lineup.json": "95bbb4f71d15ab8d58e86201e4a543a38c73b186b09e2a570b24be5fdc89fe58",
     "com/cultureblocs/place/profile.json": "b8dcbab12772b366f843c4fe7102e859ef2b91d896e7ff6e857c1ebbfc0752f1",
