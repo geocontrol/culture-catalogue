@@ -423,16 +423,17 @@
     },
     "source": {
       "type": "object",
-      "description": "Where a record's information came from (role `source`), or who or what passed it on (role `via`). Give at least one of uri, record, did or name. Optional on every current record type as `sources`. A person is named only by DID: publishers drop a `person` source without one, and a bare name with no type, uri or record, because a bare name may be a private individual.",
+      "description": "Where a record's information came from (role `source`), who or what passed it on (role `via`), or the app the author used to write and publish it (role `client`). Give at least one of uri, record, did or name. Optional on every current record type as `sources`. A person is named only by DID: publishers drop a `person` source without one, and a bare name with no type, uri or record, because a bare name may be a private individual.",
       "properties": {
         "role": {
           "type": "string",
           "maxGraphemes": 32,
           "knownValues": [
             "source",
-            "via"
+            "via",
+            "client"
           ],
-          "description": "source: where the information originated (a press release, the venue's own site, a catalogue). via: who or what passed it on (a mailing list, a friend's post, an aggregator). Readers treat any other value as source."
+          "description": "source: where the information originated (a press release, the venue's own site, a catalogue). via: who or what passed it on (a mailing list, a friend's post, an aggregator). client: the app or service the author used to write and publish this record (e.g. Auracles for a creative profile, Orbal for a check-in); a claim made by that app, not proof. An app that is also where the data came from gets two entries, one of each role. An app that edits a record replaces any other client entry with its own. Readers treat any other value as source."
         },
         "type": {
           "type": "string",
@@ -448,9 +449,10 @@
             "record",
             "organisation",
             "person",
-            "firsthand"
+            "firsthand",
+            "app"
           ],
-          "description": "What kind of source. firsthand: the author saw or heard it themselves. Advisory: new kinds need no schema change."
+          "description": "What kind of source. firsthand: the author saw or heard it themselves. app: software or a service, normally with role client. Advisory: new kinds need no schema change."
         },
         "name": {
           "type": "string",
